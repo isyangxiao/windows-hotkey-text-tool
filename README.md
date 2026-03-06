@@ -1,6 +1,7 @@
 # 重复输入快捷键工具
 
 基于 Windows 全局快捷键的轻量文本输入工具，用于解决实际工作中**重复输入固定文本**的问题。
+请直接下载压缩包：运行start_hotkey_hidden.vbs文件就可以了，若有调整请直接修改hotkey_config.json文件。
 
 ## Features
 - 多快捷键映射多段文本
