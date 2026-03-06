@@ -1,0 +1,12 @@
+{
+  "hotkeys": [
+    {
+      "hotkey": "CTRL+ALT+H",
+      "text": "hello"
+    },
+    {
+      "hotkey": "CTRL+ALT+K",
+      "text": "world"
+    }
+  ]
+}
